@@ -4,6 +4,10 @@ Portfólio profissional de [Diego Vieira de Souza](https://github.com/diegovieir
 Java com foco em back-end e full stack. Construído com **Next.js**, **React**, **TypeScript** e
 **Tailwind CSS**, com identidade visual escura e laranja.
 
+**[Abrir portfólio](https://portfolio-diego-vieira.vercel.app/)** · **[Projetos](https://portfolio-diego-vieira.vercel.app/projetos)** · **[Certificações](https://portfolio-diego-vieira.vercel.app/certificacoes)**
+
+Construí este site para apresentar meus projetos, minha trajetória em ADS e meu foco em back-end Java. Para ver código de aplicação, comece pelo [Busca CEP](https://github.com/diegovieiradv/project-busca-cep) e pelo [Sentinel](https://github.com/diegovieiradv/project-sentinel).
+
 ## Funcionalidades
 
 - Página inicial com hero, resumo, stack principal, projetos em destaque, certificações e trajetória.
@@ -58,10 +62,10 @@ public/
 
 ## Como rodar
 
-Pré-requisitos: Node.js 20+.
+Pré-requisito: Node.js 22+.
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -76,12 +80,11 @@ Abra [http://localhost:3000](http://localhost:3000).
 | `npm start`         | Servidor de produção        |
 | `npm run lint`      | ESLint                      |
 | `npm run typecheck` | Verificação de tipos        |
-| `npm run format`    | Prettier                    |
+| `npm run format:check` | Conferência de formatação |
 
 ## Personalizando
 
-Os dados pessoais e do portfólio ficam centralizados em `src/data/`, com placeholders
-(`[ADICIONAR ...]`) para você preencher:
+Os dados do portfólio ficam centralizados em `src/data/`. Dados de projeto podem ser atualizados sem recriar as páginas ou alterar o layout:
 
 - **`src/data/personal.ts`** — nome, e-mail, telefone, WhatsApp, LinkedIn, GitHub e currículo.
 - **`src/data/projects.ts`** — projetos, páginas individuais e categorias.
@@ -89,8 +92,7 @@ Os dados pessoais e do portfólio ficam centralizados em `src/data/`, com placeh
 - **`src/data/certifications.ts`** — certificações (status e link de validação).
 - **`src/data/experience.ts`** — experiências profissionais e entregas.
 
-Para ativar as seções do GitHub, substitua `[ADICIONAR GITHUB]` pelo seu usuário (ex.:
-`diegovieiradv`). As seções aparecem automaticamente.
+Para reutilizar o projeto, troque os dados de identificação, links, currículo e usuário do GitHub antes de publicar.
 
 ## Deploy
 
