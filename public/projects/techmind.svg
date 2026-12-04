@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title">
+<title id="title">TechMind · hackathon ONE / No Country</title>
+<defs><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#343946"/></pattern></defs>
+<rect width="1200" height="675" rx="28" fill="#151820"/>
+<rect x="600" y="56" width="550" height="563" rx="30" fill="url(#grid)" opacity=".7"/>
+<path d="M73 568h277" stroke="#fb923c" stroke-width="4"/>
+<text x="73" y="230" fill="#fb923c" font-family="monospace" font-size="30" font-weight="700" letter-spacing="5">PROJETO EM EQUIPE</text>
+<text x="66" y="375" fill="#f6f7fa" font-family="sans-serif" font-size="150" font-weight="700">TechMind</text>
+<text x="74" y="470" fill="#d5dbe6" font-family="sans-serif" font-size="40">Hackathon ONE / No Country</text>
+<g fill="#29201d" stroke="#fb923c" stroke-width="4">
+<path d="M989 239V423M906 330h166" fill="none"/>
+<circle cx="989" cy="239" r="14"/><circle cx="989" cy="423" r="14"/><circle cx="906" cy="330" r="14"/><circle cx="1072" cy="330" r="14"/>
+<circle cx="989" cy="330" r="34"/>
+</g>
+</svg>
