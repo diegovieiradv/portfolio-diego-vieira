@@ -310,44 +310,71 @@ export const projects: Project[] = [
     category: "Sistemas",
   },
   {
-    title: "FlowForge",
+    title: "Forja Fluxo",
     slug: "flowforge",
     summary:
-      "Plataforma de automação visual de workflows: etapas conectadas em um fluxo executável, com acompanhamento do que foi executado e do que falhou.",
+      "Plataforma de automação que permite desenhar fluxos de trabalho em um editor visual e conectar etapas de um processo entre sistemas.",
     description:
-      "O ponto de partida é simples: montar processos repetitivos por construção visual, ligando etapas em sequência até formar um fluxo completo. A intenção é que quem conhece o processo consiga desenhá-lo sem depender de alguém para conectar cada parte manualmente. O acompanhamento da execução faz parte do produto: é preciso saber o que rodou, onde parou e por quê.",
+      "Forja Fluxo foi criado para transformar tarefas repetitivas em fluxos que uma equipe consegue visualizar, revisar e reutilizar. No editor, cada nó representa uma etapa; as conexões mostram a ordem e as dependências. Por exemplo, um fluxo pode receber uma solicitação, validar os dados e encaminhá-la ao sistema responsável.\n\nO editor visual e a validação da estrutura dos fluxos já foram trabalhados e testados. O projeto segue em desenvolvimento para ampliar a execução de automações, as integrações e o acompanhamento de falhas.",
     problem:
-      "Processos que dependem de tarefas repetitivas e de passagens de mão entre etapas consomem horas que poderiam ir para trabalho de maior valor. Muitas dessas automações existem apenas na cabeça de quem sempre fez a tarefa, o que deixa a operação frágil. Quando algo muda, ninguém enxerga onde o fluxo parou de funcionar.",
+      "Quando tarefas passam manualmente por várias ferramentas, é difícil entender o processo completo e descobrir em que etapa aconteceu uma falha.",
     solution:
-      "A ideia é dispor de um ambiente visual de criação de workflows, no qual o usuário conecta etapas, define a ordem e dispara a execução. Cada fluxo teria seu histórico, com o resultado de cada etapa registrado e a falha localizada. A automação deixa de ser uma tarefa dispersa e passa a ser um processo nomeado, revisável e acompanhável.",
+      "Representar o processo como um grafo de etapas conectadas, validar sua estrutura e preparar a execução e o acompanhamento em um só lugar.",
     audience:
-      "Para times que executam processos com etapas encadeadas e querem reduzir o trabalho manual sem ficar dependentes de uma pessoa específica para manter cada automação.",
+      "Equipes de desenvolvimento e operações que precisam integrar sistemas e reduzir tarefas manuais.",
     features: [
-      "Construção de fluxos pela conexão visual de etapas",
-      "Biblioteca de etapas reutilizáveis entre diferentes fluxos",
-      "Execução dos fluxos com registro do resultado de cada etapa",
-      "Histórico de execuções concluídas e interrompidas",
-      "Aviso quando um fluxo não chega ao fim",
-      "Edição e reexecução de um fluxo já existente",
+      "Editor visual de fluxos com nós e conexões",
+      "Validação da estrutura do fluxo",
+      "Em evolução: execução de automações, integrações e histórico por etapa",
     ],
     benefits: [
-      "Menos tarefas manuais repetitivas no dia a dia",
-      "Processos registrados em vez de depender da memória de alguém",
-      "Montagem rápida de um novo fluxo a partir de blocos existentes",
-      "Visão do que foi executado e do que falhou",
-      "Menos dependência de uma única pessoa para manter o processo",
+      "Documentar processos na própria interface",
+      "Reduzir tarefas manuais na passagem de dados entre ferramentas",
+      "Facilitar a identificação de falhas em fluxos encadeados",
     ],
-    roadmap: [
-      "Descrever o modelo de uma etapa e de um fluxo",
-      "Escolher um processo real do dia a dia como caso inicial",
-      "Estabelecer o acompanhamento das execuções e o tratamento de falhas",
-      "Padronizar como os fluxos são organizados e reutilizados",
+    technologies: ["Java", "Spring Boot", "Next.js", "React Flow"],
+    technologyGroups: [
+      { label: "Frontend", items: ["Next.js", "React Flow"] },
+      { label: "Backend e dados", items: ["Java", "Spring Boot", "PostgreSQL"] },
     ],
-    technologies: [],
-    status: "planejado",
+    status: "em desenvolvimento",
     images: ["/projects/placeholder.png"],
     featured: false,
     category: "Automação",
+  },
+  {
+    title: "educAI",
+    slug: "educai",
+    summary:
+      "Plataforma de aprendizagem de programação que usa IA para organizar trilhas de estudo em mapas interativos, do básico ao avançado.",
+    description:
+      "No educAI, a pessoa escolhe um tema de programação e recebe uma trilha organizada em tópicos, com explicações e atividades para praticar. A proposta é ajudar estudantes a decidir por onde começar e o que revisar antes de avançar.\n\nA aplicação usa IA para apoiar a geração das trilhas e a mentoria em conversa. A validação de exercícios e o registro de tentativas e progresso fazem parte da evolução do projeto, que ainda está em desenvolvimento.",
+    problem:
+      "Quem aprende programação por conta própria encontra muito conteúdo, mas nem sempre sabe em que ordem estudar ou o que praticar depois de cada tópico.",
+    solution:
+      "Organizar o estudo em um mapa interativo e aproximar teoria, prática e orientação em uma mesma experiência.",
+    audience:
+      "Estudantes de programação e desenvolvedores que querem aprender uma nova linguagem ou área de forma estruturada.",
+    features: [
+      "Trilhas de estudo personalizadas por tema",
+      "Mapas interativos para navegar pelos tópicos",
+      "Mentoria em conversa com IA",
+      "Em evolução: validação de exercícios, histórico de tentativas e acompanhamento do progresso",
+    ],
+    benefits: [
+      "Ter uma sequência clara de estudo em vez de uma lista solta de materiais",
+      "Transformar cada tópico em uma oportunidade de prática",
+    ],
+    technologies: ["Next.js", "TypeScript", "Supabase", "Gemini"],
+    technologyGroups: [
+      { label: "Interface", items: ["Next.js", "React", "TypeScript", "Tailwind CSS", "React Flow"] },
+      { label: "Autenticação e dados", items: ["Supabase Auth", "PostgreSQL"] },
+      { label: "Inteligência artificial", items: ["Vercel AI SDK", "Gemini", "Groq"] },
+    ],
+    status: "em desenvolvimento",
+    images: ["/projects/placeholder.png"],
+    featured: false,
+    category: "Full stack",
   },
   {
     title: "DevGuard AI",
