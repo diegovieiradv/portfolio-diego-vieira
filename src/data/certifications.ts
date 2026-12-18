@@ -2,6 +2,24 @@ import type { Certification } from "@/types/certification";
 
 export const certifications: Certification[] = [
   {
+    id: "bootcamp-santander-ciberseguranca",
+    title: "Bootcamp Santander — Cibersegurança do Zero à Prática",
+    institution: "DIO em parceria com Santander",
+    category: "curso",
+    area: "Cibersegurança",
+    courseStatus: "completed",
+    certificateStatus: "available",
+    duration: "37 horas",
+    description:
+      "Bootcamp concluído em 18 de dezembro de 2026, com fundamentos de cibersegurança e desafios práticos de prevenção e mitigação de ameaças.",
+    skills: ["Cibersegurança", "Segurança da informação"],
+    date: null,
+    credentialUrl: null,
+    certificateImage: "/certifications/dio-santander-ciberseguranca.png",
+    certificatePdf: null,
+    image: null,
+  },
+  {
     id: "oci-foundations-associate",
     title: "Oracle Cloud Infrastructure Foundations Associate",
     institution: "Oracle",
